@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperial Hotel Quiz - The Imperial Hotel Blackpool</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="nav-container">
+                <h1 class="site-title">The Imperial Hotel Blackpool</h1>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#history">History & Timeline</a></li>
+                    <li><a href="index.html#guests">Guests & Events</a></li>
+                    <li><a href="index.html#architecture">Architecture & Layout</a></li>
+                    <li><a href="index.html#rumours">Rumours & Myths</a></li>
+                    <li><a href="quiz.html" class="active">Quiz</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Quiz Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Imperial Hotel Quiz</h2>
+                <p class="hero-subtitle">Test Your Knowledge of Blackpool's Most Distinguished Hotel</p>
+                <p class="hero-description">
+                    Challenge yourself with questions about the Imperial Hotel's rich history, famous guests, 
+                    architectural features, and fascinating stories spanning over 150 years.
+                </p>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="content-section">
+            <div class="section-container">
+                <div class="quiz-header">
+                    <div class="score-display">
+                        <span class="score-label">Score:</span>
+                        <span id="score">0</span>
+                        <span class="score-separator">/</span>
+                        <span id="total-questions">10</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="progress" class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <form id="quiz-form">
+                    <!-- Question 1 -->
+                    <div class="question-block" data-question="1">
+                        <h3 class="question-title">When was the Imperial Hotel first constructed and when did it officially open?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q1" value="a">
+                                <span class="option-text">Construction: 1860-1865; Opened: 1867</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q1" value="b">
+                                <span class="option-text">Construction: 1865-1870; Opened: 1872</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q1" value="c">
+                                <span class="option-text">Construction: 1855-1860; Opened: 1865</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q1" value="d">
+                                <span class="option-text">Construction: 1870-1875; Opened: 1877</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="question-block" data-question="2">
+                        <h3 class="question-title">What two significant roles did the Imperial Hotel serve during the World Wars?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q2" value="a">
+                                <span class="option-text">WWI: Officers' hospital; WWII: Government department offices</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q2" value="b">
+                                <span class="option-text">WWI: Refugee center; WWII: Military headquarters</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q2" value="c">
+                                <span class="option-text">WWI: Training facility; WWII: Prison camp</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q2" value="d">
+                                <span class="option-text">WWI: Supply depot; WWII: Communication center</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="question-block" data-question="3">
+                        <h3 class="question-title">Which famous author was one of the hotel's first guests?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q3" value="a">
+                                <span class="option-text">Charles Dickens</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q3" value="b">
+                                <span class="option-text">William Shakespeare</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q3" value="c">
+                                <span class="option-text">Jane Austen</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q3" value="d">
+                                <span class="option-text">Oscar Wilde</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="question-block" data-question="4">
+                        <h3 class="question-title">What architectural style is the Imperial Hotel designed in?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q4" value="a">
+                                <span class="option-text">French Renaissance</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q4" value="b">
+                                <span class="option-text">Gothic Revival</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q4" value="c">
+                                <span class="option-text">Art Deco</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q4" value="d">
+                                <span class="option-text">Victorian Gothic</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 5 -->
+                    <div class="question-block" data-question="5">
+                        <h3 class="question-title">Which royal guests have stayed at the Imperial Hotel?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q5" value="a">
+                                <span class="option-text">Queen Elizabeth The Queen Mother and Princess Margaret</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q5" value="b">
+                                <span class="option-text">King George V and Queen Mary</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q5" value="c">
+                                <span class="option-text">Prince Charles and Princess Diana</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q5" value="d">
+                                <span class="option-text">King Edward VII and Queen Alexandra</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 6 -->
+                    <div class="question-block" data-question="6">
+                        <h3 class="question-title">What was the purpose of the Turkish baths when they were installed around 1909?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q6" value="a">
+                                <span class="option-text">Water-based hydropathic treatments</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q6" value="b">
+                                <span class="option-text">Luxury spa services for wealthy guests</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q6" value="c">
+                                <span class="option-text">Medical rehabilitation facilities</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q6" value="d">
+                                <span class="option-text">Private bathing for royal guests</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 7 -->
+                    <div class="question-block" data-question="7">
+                        <h3 class="question-title">What was the function of the mortician's slab in the hotel's basement?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q7" value="a">
+                                <span class="option-text">To prepare bodies of officers who died during WWI for burial</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q7" value="b">
+                                <span class="option-text">For food preparation in the hotel kitchen</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q7" value="c">
+                                <span class="option-text">As a medical examination table for guests</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q7" value="d">
+                                <span class="option-text">For laundry and housekeeping services</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 8 -->
+                    <div class="question-block" data-question="8">
+                        <h3 class="question-title">What is significant about the "Washington Street" function room?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q8" value="a">
+                                <span class="option-text">Its nautical-themed friezes have separate Grade II Heritage Listed status</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q8" value="b">
+                                <span class="option-text">It was designed by Winston Churchill</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q8" value="c">
+                                <span class="option-text">It was the original ballroom from 1901</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q8" value="d">
+                                <span class="option-text">It contains the original Turkish baths</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 9 -->
+                    <div class="question-block" data-question="9">
+                        <h3 class="question-title">Why is the myth of secret tunnels beneath the Imperial Hotel considered historically implausible?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q9" value="a">
+                                <span class="option-text">Blackpool's unstable sandy soil makes extensive tunneling difficult</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q9" value="b">
+                                <span class="option-text">The hotel was built too recently for such tunnels to exist</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q9" value="c">
+                                <span class="option-text">No historical records mention tunnel construction</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q9" value="d">
+                                <span class="option-text">The building's foundation is too shallow for tunnels</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Question 10 -->
+                    <div class="question-block" data-question="10">
+                        <h3 class="question-title">What was the hotel's initial business model that contributed to its early financial struggles?</h3>
+                        <div class="options">
+                            <label class="option">
+                                <input type="radio" name="q10" value="a">
+                                <span class="option-text">Targeting wealthy long-term guests when Blackpool wasn't yet established for such clientele</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q10" value="b">
+                                <span class="option-text">Offering luxury services at prices too high for the local market</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q10" value="c">
+                                <span class="option-text">Focusing only on summer tourism in a year-round destination</span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q10" value="d">
+                                <span class="option-text">Competing directly with established London hotels</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-actions">
+                        <button type="button" id="submit-quiz" class="btn btn-primary">Submit Quiz</button>
+                        <button type="button" id="reset-quiz" class="btn btn-secondary">Reset Quiz</button>
+                    </div>
+                </form>
+
+                <div id="results" class="results-section" style="display: none;">
+                    <h3 class="results-title">Quiz Results</h3>
+                    <div class="results-content">
+                        <div class="final-score">
+                            <span class="score-label">Final Score:</span>
+                            <span id="final-score">0</span>
+                            <span class="score-separator">/</span>
+                            <span id="final-total">10</span>
+                        </div>
+                        <div class="score-message" id="score-message"></div>
+                        <div class="answers-review" id="answers-review"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p class="credits">Curated by Ryan Snape</p>
+            <p class="attribution">Historical research and archival materials attributed to sources as documented in the comprehensive historical record.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Quiz data with correct answers
+        const correctAnswers = {
+            q1: 'a',
+            q2: 'a', 
+            q3: 'a',
+            q4: 'a',
+            q5: 'a',
+            q6: 'a',
+            q7: 'a',
+            q8: 'a',
+            q9: 'a',
+            q10: 'a'
+        };
+
+        // Quiz state
+        let currentScore = 0;
+        let answeredQuestions = 0;
+        const totalQuestions = 10;
+
+        // DOM elements
+        const scoreElement = document.getElementById('score');
+        const progressElement = document.getElementById('progress');
+        const submitButton = document.getElementById('submit-quiz');
+        const resetButton = document.getElementById('reset-quiz');
+        const resultsSection = document.getElementById('results');
+        const finalScoreElement = document.getElementById('final-score');
+        const scoreMessageElement = document.getElementById('score-message');
+        const answersReviewElement = document.getElementById('answers-review');
+
+        // Update score and progress
+        function updateScore() {
+            scoreElement.textContent = currentScore;
+            const progressPercentage = (answeredQuestions / totalQuestions) * 100;
+            progressElement.style.width = progressPercentage + '%';
+        }
+
+        // Check individual answer
+        function checkAnswer(questionName, selectedValue) {
+            const isCorrect = correctAnswers[questionName] === selectedValue;
+            const questionBlock = document.querySelector(`[data-question="${questionName.slice(1)}"]`);
+            
+            // Remove previous feedback
+            questionBlock.querySelectorAll('.option').forEach(option => {
+                option.classList.remove('correct', 'incorrect');
+            });
+
+            // Add feedback to selected option
+            const selectedOption = questionBlock.querySelector(`input[name="${questionName}"]:checked`);
+            if (selectedOption) {
+                const optionLabel = selectedOption.closest('.option');
+                optionLabel.classList.add(isCorrect ? 'correct' : 'incorrect');
+            }
+
+            return isCorrect;
+        }
+
+        // Handle radio button changes
+        document.querySelectorAll('input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                const questionName = this.name;
+                const selectedValue = this.value;
+                
+                // Check if this question was already answered
+                const wasAnswered = document.querySelector(`input[name="${questionName}"]:checked`);
+                if (!wasAnswered) {
+                    answeredQuestions++;
+                }
+                
+                // Check the answer
+                const isCorrect = checkAnswer(questionName, selectedValue);
+                
+                // Update score
+                if (isCorrect) {
+                    currentScore++;
+                }
+                
+                updateScore();
+            });
+        });
+
+        // Submit quiz
+        submitButton.addEventListener('click', function() {
+            const allAnswered = answeredQuestions === totalQuestions;
+            
+            if (!allAnswered) {
+                alert('Please answer all questions before submitting.');
+                return;
+            }
+
+            // Show results
+            resultsSection.style.display = 'block';
+            finalScoreElement.textContent = currentScore;
+            
+            // Generate score message
+            const percentage = (currentScore / totalQuestions) * 100;
+            let message = '';
+            if (percentage >= 90) {
+                message = 'Excellent! You have an outstanding knowledge of the Imperial Hotel!';
+            } else if (percentage >= 70) {
+                message = 'Well done! You have a good understanding of the Imperial Hotel\'s history.';
+            } else if (percentage >= 50) {
+                message = 'Not bad! You know some interesting facts about the Imperial Hotel.';
+            } else {
+                message = 'Keep learning! The Imperial Hotel has many more fascinating stories to discover.';
+            }
+            
+            scoreMessageElement.textContent = message;
+            
+            // Generate answers review
+            let reviewHTML = '<h4>Answer Review:</h4><ul>';
+            for (let i = 1; i <= totalQuestions; i++) {
+                const questionName = `q${i}`;
+                const selectedAnswer = document.querySelector(`input[name="${questionName}"]:checked`);
+                const isCorrect = selectedAnswer && correctAnswers[questionName] === selectedAnswer.value;
+                
+                reviewHTML += `<li class="${isCorrect ? 'correct-answer' : 'incorrect-answer'}">`;
+                reviewHTML += `Question ${i}: ${isCorrect ? 'Correct' : 'Incorrect'}`;
+                reviewHTML += '</li>';
+            }
+            reviewHTML += '</ul>';
+            
+            answersReviewElement.innerHTML = reviewHTML;
+            
+            // Scroll to results
+            resultsSection.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Reset quiz
+        resetButton.addEventListener('click', function() {
+            // Reset form
+            document.getElementById('quiz-form').reset();
+            
+            // Reset state
+            currentScore = 0;
+            answeredQuestions = 0;
+            
+            // Reset UI
+            updateScore();
+            resultsSection.style.display = 'none';
+            
+            // Remove feedback classes
+            document.querySelectorAll('.option').forEach(option => {
+                option.classList.remove('correct', 'incorrect');
+            });
+        });
+
+        // Initialize
+        updateScore();
+    </script>
+</body>
+</html>
